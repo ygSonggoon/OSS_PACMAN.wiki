@@ -6,14 +6,6 @@ This is OSS_PACMAN wiki, and you can learn about functions inside OSS_PACMAN pro
 
 OSS_PACMAN 프로젝트 내 구성된 함수를 설명하는 Wiki Docs 입니다.
 
-## [Initialize Part]
-
-### init_game
-
-[**Describe**]
-
-게임 초기화를 위한 함수입니다.
-
 ## [Object Checking Part]
 
 ### has_coin_in_position
